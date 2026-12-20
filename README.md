@@ -165,7 +165,6 @@ SmartHome-AI-Booking-System/
 │       ├── pages/       # Route-level page components
 │       └── utils/       # API client (Axios)
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
@@ -205,12 +204,6 @@ SmartHome-AI-Booking-System/
 6. **Video Consultations** — WebRTC for remote service diagnosis
 7. **Subscription Plans** — Monthly plans for frequent customers
 8. **Multi-language Support** — i18n for regional languages across India
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ---
 
